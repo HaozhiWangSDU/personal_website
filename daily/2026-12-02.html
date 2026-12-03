@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="daily-feed-date" content="2026-12-02">
+  <meta name="daily-feed-title" content="山大信息日报 2026-12-02">
+  <meta name="daily-feed-item-count" content="7">
+  <meta name="daily-feed-needs-review-count" content="2">
+  <title>山大信息日报 2026-12-02</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --ink: #172033;
+      --muted: #627086;
+      --line: #dfe5ee;
+      --panel: #ffffff;
+      --accent: #0f766e;
+      --accent-2: #1d4ed8;
+      --warn: #b45309;
+      --ok-bg: #e8f5f2;
+      --review-bg: #fff4df;
+      --checked-bg: #edf2ff;
+    }
+    * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { color: var(--accent-2); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    h1, h2, h3, p, a, span, strong, dd {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .page {
+      width: min(1120px, calc(100% - 28px));
+      margin: 0 auto;
+      padding: 28px 0 52px;
+    }
+    .hero {
+      max-width: 100%;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+    .hero.compact { margin-bottom: 18px; }
+    .topnav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .topnav a, .pagination a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+    .disclaimer {
+      max-width: 780px;
+      margin: 14px 0 0;
+      color: var(--muted);
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 22px 0 0;
+    }
+    .meta-grid div {
+      min-width: 0;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfe;
+    }
+    .meta-grid dt {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+    .meta-grid dd {
+      margin: 0;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+    .notice {
+      max-width: 100%;
+      margin-top: 18px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--ok-bg);
+      color: #115e59;
+    }
+    .section-nav {
+      max-width: 100%;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 14px 2px;
+      margin: 10px 0 4px;
+    }
+    .section-nav a {
+      flex: 0 0 auto;
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+    .sections {
+      display: grid;
+      gap: 16px;
+    }
+    .section-block {
+      max-width: 100%;
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      padding: 22px;
+    }
+    .section-block h2 {
+      margin: 0 0 12px;
+      font-size: 1.35rem;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+    .section-block p, .feed-item p { margin: 8px 0 0; }
+    .items {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .feed-item {
+      max-width: 100%;
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfe;
+      padding: 16px;
+    }
+    .feed-item h3 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+      line-height: 1.4;
+      letter-spacing: 0;
+      overflow-wrap: anywhere;
+    }
+    .item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink);
+      background: #eef2f7;
+    }
+    .pill.enough { background: var(--ok-bg); color: #115e59; }
+    .pill.checked { background: var(--checked-bg); color: #1e3a8a; }
+    .pill.review { background: var(--review-bg); color: var(--warn); }
+    .source-link {
+      display: inline-flex;
+      margin-top: 12px;
+      font-weight: 700;
+    }
+    .empty { color: var(--muted); }
+    .archive-list {
+      display: grid;
+      gap: 10px;
+    }
+    .archive-row {
+      max-width: 100%;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      gap: 12px;
+      align-items: center;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+    .archive-row a {
+      display: grid;
+      gap: 2px;
+      min-width: 0;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .archive-row strong { overflow-wrap: anywhere; }
+    .archive-date, .archive-count {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .pagination {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 22px;
+      color: var(--muted);
+    }
+    @media (max-width: 760px) {
+      .page { width: min(100% - 18px, 1120px); padding-top: 12px; }
+      .hero, .section-block { padding: 18px; }
+      .meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .items { grid-template-columns: 1fr; }
+      .archive-row { grid-template-columns: 1fr; align-items: start; }
+    }
+    @media (max-width: 430px) {
+      .hero, .section-block { padding: 16px; }
+      .meta-grid { grid-template-columns: 1fr; }
+      .topnav a, .pagination a { min-height: 34px; padding: 5px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <nav class="topnav" aria-label="日报导航">
+        <a href="index.html">历史</a>
+        <a href="latest.html">最新</a>
+      </nav>
+      <p class="eyebrow">SDU Daily Feed · 2026-12-02</p>
+      <h1>山大信息日报 2026-12-02</h1>
+      <p class="disclaimer">本页由公开网页自动抓取并经 AI 辅助整理生成，原始链接为准。</p>
+      <dl class="meta-grid"><div><dt>生成时间</dt><dd>2026-12-03T09:42:17.166689+09:00</dd></div><div><dt>状态</dt><dd>需核查</dd></div><div><dt>条目</dt><dd>7</dd></div><div><dt>需核查</dt><dd>2</dd></div></dl>
+      
+    </header>
+    <nav class="section-nav" aria-label="栏目导航"><a href="#section-1">数据完整性状态</a><a href="#section-2">本科与研究生教学相关</a><a href="#section-3">医学、齐鲁医院、齐鲁医学院动态与机会</a><a href="#section-4">医院招聘 / 政策 / 人事机构变化</a><a href="#section-5">科研、基金、会议、讲座</a><a href="#section-6">低价值或仅作背景的信息</a><a href="#section-7">需打开原文核查</a></nav>
+    <section class="sections"><article class="section-block"><h2 id="section-1">数据完整性状态</h2>
+<p>学校侧采集成功（40 条记录，列表页全部正常），1 个来源失败：青春山大首页 IP 授权拦截（与 11-29、11-30 期一致的波动）。文章页拦截波动：学生在线、研究生院、本科教学网内容页本轮均被 IP 授权拦截；2 条当日新通知（勤工助学优秀个人评选、本科生党支部书记及学生党员骨干集中培训）正文未取到，已通过"最新关注"列表页核实发布日期与通知要点后列入"需打开原文核查"。本科教学网"新版工作通知"栏 14 条经编号断代判定为基线前滞留旧项排除；新闻网 2 条无发布日期条目经断代判定为既往宣传回顾排除；校长奖公示、观影活动通知 2 条已在上期发布，本期省略；研究生院 4 条、学生在线 3 条及新闻网、教学网栏目页共 6 条为栏目页误抓排除。</p><p>附件 2 个均属于被排除的非目标日期旧文（暑期社会实践资助公示附件下载解析成功后按清理边界删除；寒假交流项目附件为需人工核查），不影响本期数据；清理 2/2 完成、无错误。</p><p>招聘侧为部分覆盖警告：48 个来源，2 条新发现已并入本期；排除 2931 条（本轮未观测 1660、范围外 931、已发布 168、过期或无发布日期 40、初始基线 131、未来发布 1）。济南市卫健招聘动态分页未完整回填、1 个 doc 附件格式不支持，属覆盖缺口。</p><p>历史缺口（均未回填）：2026-11-25、2026-11-27 采集缺失；2026-12-01 发布未确认——该期采集已完成且数据完整，但发布流程未执行，是否补发待定。另：今日首次采集尝试因托管任务超时中断，招聘侧残留 1 个无汇总文件的运行目录，留待维护清理；重跑后本期数据完整。</p><p>招聘监控：检查部分失败或未完成；检查时间 2026-12-03T09:42:17.166689+09:00；来源 48 个；新发现或更新医师相关信息 0 条；覆盖不完整，不能据此判断没有新招聘</p></article>
+<article class="section-block"><h2 id="section-2">本科与研究生教学相关</h2>
+<p class="empty">无可发布信息。</p></article>
+<article class="section-block"><h2 id="section-3">医学、齐鲁医院、齐鲁医学院动态与机会</h2>
+<p class="empty">无可发布信息。</p></article>
+<article class="section-block"><h2 id="section-4">医院招聘 / 政策 / 人事机构变化</h2>
+<div class="items">
+<article class="feed-item">
+  <h3>山东医药大学附属医院2026年公开招聘人员公告</h3>
+  <div class="item-meta">
+    <span>省属事业单位公开招聘服务平台 / 山东省人力资源和社会保障厅</span>
+    <span class="pill checked">已核查原文</span>
+  </div>
+  <p>山东医药大学附属医院（滨州，省属三甲综合医院、省级区域医疗中心）2026年面向社会公开招聘112名，具体岗位见附件岗位汇总表。报名时间2026年12月7日9:00至12月11日16:00，登录医院官网（www.byfy.cn/Rlzyb）报名系统提交，每人限报一个岗位；初审12月7日11:00至12月12日16:00，缴费截至12月13日16:00（笔试考务费每人每科50元）。年龄要求：初级岗位40周岁以下、中级45周岁以下、副高级50周岁以下。考试采取笔试加面试，笔试设最低合格分数线。公告发布于2026-12-02。</p>
+  <a class="source-link" href="https://hrss.shandong.gov.cn/articles/ch00232/202612/863c15cb-ee46-4494-a3e2-9e4747ebee32.shtml" target="_blank" rel="noopener noreferrer">打开原文</a>
+</article>
+<article class="feed-item">
+  <h3>聊城市大学生乡村医生专项计划公开招聘2026届医学专业毕业生面试公告</h3>
+  <div class="item-meta">
+    <span>聊城市卫生健康委员会 / 公告公示</span>
+    <span class="pill checked">已核查原文</span>
+  </div>
+  <p>聊城市大学生乡村医生专项计划（2026届医学专业毕业生）招聘进入面试阶段：面试定于2026年12月5日8:30-17:00在聊城市人民医院东昌府院区举行，采用结构化面试，时长10分钟，内容为卫生相关专业知识，合格线70分。面试通知单须于12月2日8:30至12月4日12:00到报考所属县（市、区）卫生健康局领取，逾期视为放弃面试资格。公告发布于2026-12-01。</p>
+  <a class="source-link" href="http://wjw.liaocheng.gov.cn/channel_t_172_12615/doc_6b0e7ba059ea89307cd49a13.html" target="_blank" rel="noopener noreferrer">打开原文</a>
+</article>
+</div></article>
+<article class="section-block"><h2 id="section-5">科研、基金、会议、讲座</h2>
+<div class="items">
+<article class="feed-item">
+  <h3>李远宁教授团队在PNAS发表真核生物向蓝细菌水平基因转移研究</h3>
+  <div class="item-meta">
+    <span>山东大学新闻网 / 学术纵横</span>
+    <span class="pill enough">摘要足够</span>
+  </div>
+  <p>海洋研究院李远宁教授团队在《美国国家科学院院刊》（PNAS）发表"The evolution and function of eukaryote-to-cyanobacteria horizontal gene transfer"，基于469个蓝细菌高质量基因组鉴定204个候选真核来源基因、59次推定转移事件，并经生化实验验证海洋固氮蓝细菌 Crocosphaera watsonii 颗粒结合型淀粉合酶（GBSS）的淀粉合成活性。山东大学为第一完成单位。2026-12-02发布。</p>
+  <a class="source-link" href="https://www.view.sdu.edu.cn/info/1021/215472.htm" target="_blank" rel="noopener noreferrer">打开原文</a>
+</article>
+<article class="feed-item">
+  <h3>朱辉教授团队在太阳风波动局地激发研究中取得进展</h3>
+  <div class="item-meta">
+    <span>山东大学新闻网 / 学术纵横</span>
+    <span class="pill enough">摘要足够</span>
+  </div>
+  <p>前沿交叉科学青岛研究院朱辉教授团队与中国科学院国家空间科学中心、南昌大学合作，利用磁层多尺度任务（MMS）在2024年5月特大地磁暴期间的高分辨率数据，于太阳风磁通量绳鞘区观测到快磁声/哨声波，并结合等离子体不稳定性分析提出平行火蛇管不稳定性为其最可能激发机制，成果发表于 The Astrophysical Journal。山东大学为第一完成单位。2026-12-02发布。</p>
+  <a class="source-link" href="https://www.view.sdu.edu.cn/info/1021/215470.htm" target="_blank" rel="noopener noreferrer">打开原文</a>
+</article>
+</div></article>
+<article class="section-block"><h2 id="section-6">低价值或仅作背景的信息</h2>
+<div class="items">
+<article class="feed-item">
+  <h3>齐鲁医院2026-12-02发布4则采购成交公告</h3>
+  <div class="item-meta">
+    <span>山东大学齐鲁医院 / 招标公告</span>
+    <span class="pill enough">摘要足够</span>
+  </div>
+  <p>齐鲁医院当日发布4则成交公告：人工智能平台评测服务，成交金额56.0万元，供应商山东正中信息技术股份有限公司（https://www.qiluhospital.cn/info/1674/402731.htm）；智能随访数据采集服务，67.5万元，供应商讯飞医疗科技股份有限公司（https://www.qiluhospital.cn/info/1674/402721.htm）；科研数据加工可信工作空间建设服务，45.8万元，供应商济南华众世纪信息技术有限公司（https://www.qiluhospital.cn/info/1674/402711.htm）；设备采购项目（工作站），18.9万元，供应商苏州德锐特成像技术有限公司（https://www.qiluhospital.cn/info/1674/402671.htm）。均为结果公告，公告期1个工作日。</p>
+  <a class="source-link" href="https://www.qiluhospital.cn/info/1674/402731.htm" target="_blank" rel="noopener noreferrer">打开原文</a>
+</article>
+</div></article>
+<article class="section-block"><h2 id="section-7">需打开原文核查</h2>
+<div class="items">
+<article class="feed-item">
+  <h3>关于评选山东大学2026年度本科生勤工助学优秀个人的通知</h3>
+  <div class="item-meta">
+    <span>学生在线 / 学工通知</span>
+    <span class="pill review">需核查原文</span>
+  </div>
+  <p>学生在线2026-12-02发布，面向各勤工助学用工单位开展2026年度"本科生勤工助学优秀个人"评选，表彰在勤工助学活动中表现优秀、成绩突出的学生典型；据列表页摘要，评选条件包含济南校本部全日制在读本科生且2026年度春季及秋季学期均参加勤工助学等。文章正文页本轮被拦截，评选名额、申报方式与截止时间未能核实，需打开原文确认。</p>
+  <a class="source-link" href="https://www.online.sdu.edu.cn/content.jsp?urltype=news.NewsContentUrl&amp;wbtreeid=1016&amp;wbnewsid=35097" target="_blank" rel="noopener noreferrer">打开原文</a>
+</article>
+<article class="feed-item">
+  <h3>关于举办2026年本科生党支部书记及学生党员骨干集中培训的通知</h3>
+  <div class="item-meta">
+    <span>学生在线 / 学工通知</span>
+    <span class="pill review">需核查原文</span>
+  </div>
+  <p>学生在线2026-12-02发布，面向各二级单位党委（党总支），举办2026年本科生党支部书记及学生党员骨干集中培训，内容围绕学习贯彻党的二十届五中全会精神、加强本科生党支部建设与学生党员骨干队伍建设。文章正文页本轮被拦截，培训时间、地点与参训要求未能核实，需打开原文确认。</p>
+  <a class="source-link" href="https://www.online.sdu.edu.cn/content.jsp?urltype=news.NewsContentUrl&amp;wbtreeid=1016&amp;wbnewsid=35094" target="_blank" rel="noopener noreferrer">打开原文</a>
+</article>
+</div></article></section>
+  </main>
+</body>
+</html>
